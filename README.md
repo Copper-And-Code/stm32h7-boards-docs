@@ -1,8 +1,8 @@
 # STM32H743 Board Documentation
 
 Photos, schematics, datasheets and demo videos for affordable STM32H743-based
-boards supported by [lv_micropython](https://github.com/lvgl/lv_micropython)
-(MicroPython with LVGL bindings).
+boards. MicroPython with LVGL runs on them with the firmware of
+[copper-and-code-mcu-boards](https://github.com/Copper-And-Code/copper-and-code-mcu-boards).
 
 These boards are commonly available on Aliexpress for around 60 EUR and
 feature an STM32H743 MCU with external SDRAM, QSPI flash, USB, UART and
@@ -61,19 +61,25 @@ Available in two hardware revisions with different pin assignments.
 │   ├── photos/
 │   └── docs/
 ├── STM32H7_CORE/
-│   ├── V10/
+│   ├── V1.0/
 │   │   ├── photos/
 │   │   └── docs/
-│   └── V13/
+│   └── V1.3/
 │       ├── photos/
 │       └── docs/
 └── videos/
 ```
 
-## Related pull requests
+## Earlier pull requests
+
+These boards were first proposed to the LVGL MicroPython projects in March
+2026. Both pull requests are closed and were not merged:
 
 - **Board definitions:** [lvgl/lv_micropython#105](https://github.com/lvgl/lv_micropython/pull/105)
 - **LTDC/Touch driver:** [lvgl/lv_binding_micropython#407](https://github.com/lvgl/lv_binding_micropython/pull/407)
+
+The boards are supported today by
+[copper-and-code-mcu-boards](https://github.com/Copper-And-Code/copper-and-code-mcu-boards).
 
 ## Display panels tested
 
@@ -84,5 +90,14 @@ Available in two hardware revisions with different pin assignments.
 
 ## License
 
-Documentation and media files in this repository are provided for reference
-purposes to support the upstream pull requests.
+Text, photos and videos in this repository are by Nunzio Raciti and are
+released under the MIT License (see [LICENSE](LICENSE)).
+
+The schematics and datasheets (the PDF files in the `docs/` folders) are not
+mine and are not covered by the MIT License. They belong to their owners,
+named in the `README.txt` next to each file where the owner is known, with
+all rights reserved. They are here only as a reference for people who own
+these boards.
+
+If you own one of these documents and want it removed, write to
+copper.e.code@gmail.com and I will remove it.
