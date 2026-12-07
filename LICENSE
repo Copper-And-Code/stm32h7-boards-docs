@@ -1,6 +1,19 @@
+This repository contains two kinds of files.
+
+1. Text, photos and videos made by Nunzio Raciti. They are released under
+   the MIT License below.
+
+2. Schematics and datasheets made by the manufacturers of the boards and
+   panels: the PDF files in the docs/ folders. They are NOT covered by the
+   MIT License. They belong to their owners, named in the README.txt next
+   to each file where the owner is known, with all rights reserved. They
+   are here for reference only.
+
+--------------------------------------------------------------------------
+
 MIT License
 
-Copyright (c) 2026 Copper And Code
+Copyright (c) 2026 Nunzio Raciti
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
