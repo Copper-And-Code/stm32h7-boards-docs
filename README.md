@@ -88,6 +88,13 @@ The boards are supported today by
 | IPS 1024x600 | 1024 x 600 | RGB 24-bit | GT911 |
 | RGB043M2 | 800 x 480 | RGB 24-bit | GT911 |
 
+## About the author
+
+This repository is a personal project. Its author works at STMicroelectronics, which
+makes the STM32H743 on these boards; the repository is not part of that work and uses
+no information from it. It is not sponsored or endorsed by ST or by the makers of the
+boards.
+
 ## License
 
 Text, photos and videos in this repository are by Nunzio Raciti and are
