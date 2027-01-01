@@ -91,12 +91,12 @@ The boards are supported today by
 ## About the author
 
 This repository is a personal project. Its author works at STMicroelectronics, which
-makes the STM32H743 on these boards; the repository is not part of that work and uses
-no information from it. It is not sponsored or endorsed by ST or by the makers of the
-boards.
+makes the STM32H743 on these boards; the repository is not part of that work and uses no
+information from it. It is not sponsored or endorsed by ST or by any other manufacturer
+of the boards and chips named here; their names only identify the hardware.
 
-It is not affiliated with or endorsed by MicroPython or LVGL, whose
-names belong to their owners.
+It is not affiliated with or endorsed by MicroPython or LVGL, whose names belong to
+their owners.
 
 ## License
 
