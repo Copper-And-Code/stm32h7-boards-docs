@@ -95,6 +95,9 @@ makes the STM32H743 on these boards; the repository is not part of that work and
 no information from it. It is not sponsored or endorsed by ST or by the makers of the
 boards.
 
+It is not affiliated with or endorsed by MicroPython or LVGL, whose
+names belong to their owners.
+
 ## License
 
 Text, photos and videos in this repository are by Nunzio Raciti and are
